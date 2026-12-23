@@ -1,43 +1,40 @@
-# Lean formalization of LS-based self-tuning regulation
+# Lean 4 formalization of least-squares self-tuning regulation
 
-Formalization archive for **LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References** by Zhaobo Liu.
+**On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain**  
+Zhaobo Liu · Shenzhen University
 
-[Paper page](https://liuzhaobo-site.github.io/ls-str-2026.html) · [Zenodo DOI](https://doi.org/10.5281/zenodo.23608534)
+[Release r15](https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15) · [Proof archive](https://github.com/liuzhaobo-site/ls-str-lean/releases/download/r15/TAC_STR-Lean-r15.zip) · [SHA-256](https://github.com/liuzhaobo-site/ls-str-lean/releases/download/r15/TAC_STR-Lean-r15.zip.sha256) · [Statement index](reports/verification_status.md) · [Verification report](reports/verification_report.md) · [中文说明](README.zh-CN.md)
 
-**[Read the current manuscript](paper/main.pdf)** · [LaTeX source](paper/main.tex) · [Manuscript ZIP](paper/LS_STR_manuscript-2026-10-24.zip)
+## Mathematical scope
 
-Manuscript version: **2026-10-24**. This revision is later than the manuscript snapshot in the proof archive below; its correspondence with the Lean code has not been rechecked.
+The main theorem establishes global stability and asymptotic tracking optimality for the unmodified least-squares self-tuning regulator under the assumptions in the manuscript. In particular, the estimated input gain is assumed to be nonzero at every finite time almost surely. The model orders may be overestimated. The proof requires neither coprimeness nor consistency of the gain estimate.
 
-**[Download the proof archive](https://github.com/liuzhaobo-site/ls-str-lean/releases/download/proofs-2026-10-24/LS_STR_gram_covariance_v2-2026-10-24.zip)** · **[Release and checksum](https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/proofs-2026-10-24)** · [中文说明](README.zh-CN.md)
+The formalization covers Theorem 1, Lemmas 1–7, Lemmas A.1, A.2 and B.1, both remarks and both cases of Example 1. Some formal proofs use alternative arguments. The [verification report](reports/verification_report.md) explains the correspondence between the manuscript and the Lean statements.
 
-The ZIP contains the complete Lean source, manuscript snapshot, detailed LaTeX/Lean correspondences, pinned dependency manifests, final audit logs, and reproduction tools. The sources are distributed inside the archive; this repository provides the release entry point.
-
-## Results and scope
-
-The recorded whole-paper run built **930 local and common modules** and checked **3778 registered declarations** against their complete Lean types, theorem status and axiom dependencies. Only `propext`, `Classical.choice` and `Quot.sound` were reported.
-
-All **31 manuscript results in the archived snapshot are VERIFIED**, with no external Guo/Tropp premise. The needed LS error bound and bounded-matrix conditional probability comparison are proved locally and supplied inside the main theorem. The proof covers FIR and ARX, finite initial histories, transition/capture, the 9/32 probability composition, and the four stability and tracking conclusions.
-
-Across the complete registry, **3776 entries are VERIFIED** and **2 unused historical sharp Tropp conditional helpers remain PARTIAL/WEAKENED**. No original manuscript result depends on them. The full historical-registry command retains strict `success: false` and `whole_paper_verified: false`, while the actual kernel and axiom audit passed. The requested scope of all 31 original results and both needed inputs passes separately.
-
-The old local interfaces had an incorrect logarithm convention and an omitted measure condition. These formalization defects were repaired; the archived manuscript was not modified. This revision proves only the literature consequences actually needed by the archived manuscript, not the entire Guo or Tropp publications.
+| Result | Lean source |
+| --- | --- |
+| Main statement and proof | [TAC.Performance](papers/TAC_STR/formal/TAC/Model.lean) · [TAC.performance11](papers/TAC_STR/formal/TAC/Complete11.lean) |
+| Conditional nonexit estimate | [Lemma 2](papers/TAC_STR/formal/TAC/UniformLocal12.lean) |
+| ARX estimates | [Lemmas 4–6](papers/TAC_STR/formal/TAC/Assembly12.lean) |
+| FIR recursion and leverage | [Lemma 7](papers/TAC_STR/formal/TAC/Lemma712.lean) · [Leverage bound](papers/TAC_STR/formal/TAC/FirSharp15.lean) |
+| Uniform martingale and matrix estimates | [Appendix A](papers/TAC_STR/formal/TAC/AppendixA15.lean) |
+| Uniform maximal estimate and application | [Appendix B](papers/TAC_STR/formal/TAC/AppendixB15.lean) · [Stopped FIR process](papers/TAC_STR/formal/TAC/FirPhysical15.lean) |
 
 ## Reproduction
 
-The archive fixes Lean/Lake **4.24.0**, Mathlib **v4.24.0** at commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`, and all transitive Git dependencies.
+Install [elan](https://github.com/leanprover/elan), Git, Bash and Python 3.9 or later. Extract the attached proof archive or check out the `r15` tag. From the project root run
 
-After extraction, start with `README.md`, `docs/RESULTS.md` and `docs/REPRODUCIBILITY.md` inside the archive. `python3 tools/check_integrity.py` verifies the distributed snapshot and its recorded audit; it does not run Lean. `verify.sh` performs a new full audit after the fixed environment is prepared. Expected strict exit codes and the literature boundary are documented there.
-
-The published ZIP was tested by native extraction, CRC, checksum and relocation checks. Four key source modules and all 31 original complete theorem types and axiom outputs were checked again using the existing pinned toolchain and compiled imports. This was not a new clean-machine installation or another compilation of all 930 modules.
-
-The formalization and correspondence records were developed with Codex and collaborating agents. Correspondence between LaTeX and Lean is a recorded Codex reading review, not a machine proof of LaTeX semantics or an independent human review.
-
-## Integrity and attribution
-
-Archive SHA-256:
-
-```text
-5bd973c28c7bf57170e36f5619b87300f51eeeb693fdcecbf6a1974e8551f04a
+```bash
+(cd common && lake exe cache get)
+bash verify.sh
 ```
 
-The audited manuscript snapshot and proof sources are preserved byte for byte in the ZIP. Development caches and trial files are excluded. Third-party attribution and the Apache 2.0 license for the adapted Doob inequality code are included in the ZIP. No blanket license has been assigned to the remaining materials; see `NOTICE.md` inside the archive.
+The project pins Lean 4.24.0 and [Mathlib at f897ebcf](https://github.com/leanprover-community/mathlib4/tree/f897ebcf72cd16f89ab4577d0c826cd14afaafc7). The first command retrieves external dependencies. The verifier builds the local libraries and writes detailed results to `logs/`.
+
+A clean build of the release archive passed all 4,018 Lake jobs. The verifier checked 482 target declarations and 3,779 historical statements. These sets overlap. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. Lean checks the formal propositions. The comparison with the manuscript is a separate review.
+
+## Version and attribution
+
+For citations, use the [r15 release record](https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15). The SHA-256 file applies to the named attachment `TAC_STR-Lean-r15.zip`. GitHub also generates archives of the repository with different packaging.
+
+See [NOTICE.md](NOTICE.md) for attribution and licensing. The [October 2026 release](https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/proofs-2026-10-24) and its [earlier manuscript](https://github.com/liuzhaobo-site/ls-str-lean/tree/eb95575b86de8a08904fff4f444cfee9a643487f/paper) are archived separately.

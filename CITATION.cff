@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this version of the Lean formalization when using these proofs."
+type: software
+title: "Lean 4 formalization of On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain"
+authors:
+  - family-names: Liu
+    given-names: Zhaobo
+version: "r15"
+url: "https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15"
+repository-code: "https://github.com/liuzhaobo-site/ls-str-lean"

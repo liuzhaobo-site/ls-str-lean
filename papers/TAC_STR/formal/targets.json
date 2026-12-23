@@ -1,0 +1,1837 @@
+{
+  "new": {
+    "TAC.comparison_energy": {
+      "file": "TAC/Actual9.lean",
+      "line": 21
+    },
+    "TAC.comparison_pos": {
+      "file": "TAC/Actual9.lean",
+      "line": 35
+    },
+    "TAC.known_rows": {
+      "file": "TAC/Actual9.lean",
+      "line": 42
+    },
+    "TAC.joint_test": {
+      "file": "TAC/Actual9.lean",
+      "line": 78
+    },
+    "TAC.Appendix.increment_sum": {
+      "file": "TAC/Appendix.lean",
+      "line": 21
+    },
+    "TAC.Appendix.trace_identity": {
+      "file": "TAC/Appendix.lean",
+      "line": 29
+    },
+    "TAC.Appendix.trace_initial": {
+      "file": "TAC/Appendix.lean",
+      "line": 53
+    },
+    "TAC.Appendix.trace_drop": {
+      "file": "TAC/Appendix.lean",
+      "line": 60
+    },
+    "TAC.Appendix.normal_weights": {
+      "file": "TAC/Appendix.lean",
+      "line": 78
+    },
+    "TAC.Appendix.firstAt_spec": {
+      "file": "TAC/Appendix.lean",
+      "line": 108
+    },
+    "TAC.Appendix.chain_step": {
+      "file": "TAC/Appendix.lean",
+      "line": 115
+    },
+    "TAC.Appendix.chain_end": {
+      "file": "TAC/Appendix.lean",
+      "line": 128
+    },
+    "TAC.Appendix.firstAt_measurable": {
+      "file": "TAC/Appendix.lean",
+      "line": 141
+    },
+    "TAC.Appendix.firstAt_stable": {
+      "file": "TAC/Appendix.lean",
+      "line": 151
+    },
+    "TAC.Appendix.pair_cover": {
+      "file": "TAC/Appendix.lean",
+      "line": 164
+    },
+    "TAC.Appendix.chain_telescope": {
+      "file": "TAC/Appendix.lean",
+      "line": 176
+    },
+    "TAC.Appendix.absorb": {
+      "file": "TAC/Appendix.lean",
+      "line": 188
+    },
+    "TAC.Arx.predictable_abel": {
+      "file": "TAC/Arx.lean",
+      "line": 11
+    },
+    "TAC.Arx.absorb_regressor": {
+      "file": "TAC/Arx.lean",
+      "line": 37
+    },
+    "TAC.Arx.absorb_lyapunov": {
+      "file": "TAC/Arx.lean",
+      "line": 43
+    },
+    "TAC.Arx.test_normal": {
+      "file": "TAC/Arx.lean",
+      "line": 49
+    },
+    "TAC.Arx.bessel": {
+      "file": "TAC/Arx.lean",
+      "line": 62
+    },
+    "TAC.Arx.gram_hardy": {
+      "file": "TAC/Arx.lean",
+      "line": 86
+    },
+    "TAC.Arx.cumulative_noise": {
+      "file": "TAC/Arx.lean",
+      "line": 137
+    },
+    "TAC.Arx.noise_products": {
+      "file": "TAC/Arx.lean",
+      "line": 158
+    },
+    "TAC.Arx.product_separation": {
+      "file": "TAC/Arx.lean",
+      "line": 163
+    },
+    "TAC.Arx.gram_closure": {
+      "file": "TAC/Arx.lean",
+      "line": 183
+    },
+    "TAC.Arx.no_first_exit": {
+      "file": "TAC/Arx.lean",
+      "line": 192
+    },
+    "TAC.arx_local12": {
+      "file": "TAC/Arx12.lean",
+      "line": 11
+    },
+    "TAC.arx_weighted_event": {
+      "file": "TAC/ArxActual.lean",
+      "line": 7
+    },
+    "TAC.arx_square_data": {
+      "file": "TAC/ArxActual.lean",
+      "line": 64
+    },
+    "TAC.arx_square_event": {
+      "file": "TAC/ArxActual.lean",
+      "line": 98
+    },
+    "TAC.closed_log_budget": {
+      "file": "TAC/ArxDet.lean",
+      "line": 9
+    },
+    "TAC.weighted_to_log": {
+      "file": "TAC/ArxDet.lean",
+      "line": 34
+    },
+    "TAC.weighted_restart": {
+      "file": "TAC/ArxDet.lean",
+      "line": 45
+    },
+    "TAC.lyapunov_prefix": {
+      "file": "TAC/ArxDet.lean",
+      "line": 75
+    },
+    "TAC.mixed_prefix": {
+      "file": "TAC/ArxDet.lean",
+      "line": 102
+    },
+    "TAC.mixed_unbounded": {
+      "file": "TAC/ArxDet.lean",
+      "line": 139
+    },
+    "TAC.restart_energy": {
+      "file": "TAC/ArxDet.lean",
+      "line": 210
+    },
+    "TAC.difference_series": {
+      "file": "TAC/ArxIdentity.lean",
+      "line": 7
+    },
+    "TAC.arx_transfer": {
+      "file": "TAC/ArxIdentity.lean",
+      "line": 48
+    },
+    "TAC.arx_split": {
+      "file": "TAC/ArxIdentity.lean",
+      "line": 89
+    },
+    "TAC.arx_conditional_loss": {
+      "file": "TAC/ArxNext.lean",
+      "line": 10
+    },
+    "TAC.arx_safe_event": {
+      "file": "TAC/ArxNext.lean",
+      "line": 25
+    },
+    "TAC.arx_comparison": {
+      "file": "TAC/ArxNext.lean",
+      "line": 54
+    },
+    "TAC.arx_budget_event": {
+      "file": "TAC/ArxScores.lean",
+      "line": 8
+    },
+    "TAC.closed_rate_of_entry_and_leverage": {
+      "file": "TAC/Assembly.lean",
+      "line": 11
+    },
+    "TAC.closed_rate_reduction": {
+      "file": "TAC/Assembly.lean",
+      "line": 72
+    },
+    "TAC.lemmas_four_to_six": {
+      "file": "TAC/Assembly12.lean",
+      "line": 37
+    },
+    "TAC.Blocks.clock": {
+      "file": "TAC/BlockJoin8.lean",
+      "line": 9
+    },
+    "TAC.Blocks.stopped_lower": {
+      "file": "TAC/BlockJoin8.lean",
+      "line": 32
+    },
+    "TAC.Blocks.clip_drift": {
+      "file": "TAC/Blocks8.lean",
+      "line": 9
+    },
+    "TAC.Blocks.variance_sum": {
+      "file": "TAC/Blocks8.lean",
+      "line": 41
+    },
+    "TAC.Blocks.lower": {
+      "file": "TAC/Blocks8.lean",
+      "line": 64
+    },
+    "TAC.Blocks.weighted_moment": {
+      "file": "TAC/Blocks8.lean",
+      "line": 121
+    },
+    "TAC.Blocks.adjacent_power": {
+      "file": "TAC/Blocks8.lean",
+      "line": 150
+    },
+    "TAC.project_budget": {
+      "file": "TAC/Budget.lean",
+      "line": 7
+    },
+    "TAC.budget_step": {
+      "file": "TAC/Budget.lean",
+      "line": 26
+    },
+    "TAC.budget_total": {
+      "file": "TAC/Budget.lean",
+      "line": 43
+    },
+    "TAC.normalized_budget": {
+      "file": "TAC/Budget.lean",
+      "line": 58
+    },
+    "TAC.predictable_event": {
+      "file": "TAC/Budget.lean",
+      "line": 86
+    },
+    "TAC.normalize_difference": {
+      "file": "TAC/Budget.lean",
+      "line": 128
+    },
+    "TAC.predictable_stopped": {
+      "file": "TAC/Budget.lean",
+      "line": 169
+    },
+    "TAC.symbol_circle": {
+      "file": "TAC/CircleNext.lean",
+      "line": 7
+    },
+    "TAC.weighted_circle": {
+      "file": "TAC/CircleNext.lean",
+      "line": 64
+    },
+    "TAC.symbol_contradiction": {
+      "file": "TAC/CircleNext.lean",
+      "line": 106
+    },
+    "TAC.prefix_filter_bound": {
+      "file": "TAC/CirclePoint.lean",
+      "line": 8
+    },
+    "TAC.window_envelope": {
+      "file": "TAC/CirclePoint.lean",
+      "line": 34
+    },
+    "TAC.projected_window_decay": {
+      "file": "TAC/CirclePoint.lean",
+      "line": 88
+    },
+    "TAC.Delayed.clipped_integral": {
+      "file": "TAC/Clip12.lean",
+      "line": 12
+    },
+    "TAC.Delayed.mean_quad": {
+      "file": "TAC/Clip12.lean",
+      "line": 71
+    },
+    "TAC.Delayed.clip_entries": {
+      "file": "TAC/Clip12.lean",
+      "line": 81
+    },
+    "TAC.Delayed.law_psd": {
+      "file": "TAC/Clip12.lean",
+      "line": 94
+    },
+    "TAC.Delayed.law_clip": {
+      "file": "TAC/Clip12.lean",
+      "line": 107
+    },
+    "TAC.Delayed.mean_measurable": {
+      "file": "TAC/Clip12.lean",
+      "line": 122
+    },
+    "TAC.Delayed.entries": {
+      "file": "TAC/Clip12.lean",
+      "line": 132
+    },
+    "TAC.Delayed.law_order": {
+      "file": "TAC/Clip12.lean",
+      "line": 147
+    },
+    "TAC.Delayed.gramtail": {
+      "file": "TAC/Clip12.lean",
+      "line": 197
+    },
+    "TAC.clock12": {
+      "file": "TAC/Clock12.lean",
+      "line": 8
+    },
+    "TAC.comparison12": {
+      "file": "TAC/Clock12.lean",
+      "line": 30
+    },
+    "TAC.stopping12": {
+      "file": "TAC/Clock12.lean",
+      "line": 60
+    },
+    "TAC.performance11": {
+      "file": "TAC/Complete11.lean",
+      "line": 13
+    },
+    "TAC.path_rate": {
+      "file": "TAC/Contradiction.lean",
+      "line": 7
+    },
+    "TAC.cooling_threshold": {
+      "file": "TAC/Cooling9.lean",
+      "line": 12
+    },
+    "TAC.tail_set": {
+      "file": "TAC/Cooling9.lean",
+      "line": 35
+    },
+    "TAC.fir_tail_budget": {
+      "file": "TAC/Cooling9.lean",
+      "line": 49
+    },
+    "TAC.fir_entry": {
+      "file": "TAC/Cooling9.lean",
+      "line": 152
+    },
+    "TAC.fir_performance": {
+      "file": "TAC/Cooling9.lean",
+      "line": 244
+    },
+    "TAC.Delayed.delayed_comparison": {
+      "file": "TAC/Delayed.lean",
+      "line": 14
+    },
+    "TAC.Delayed.clip_bounds": {
+      "file": "TAC/Delayed.lean",
+      "line": 55
+    },
+    "TAC.Delayed.trace_measurable": {
+      "file": "TAC/Delayed.lean",
+      "line": 73
+    },
+    "TAC.Delayed.clip_measurable": {
+      "file": "TAC/Delayed.lean",
+      "line": 78
+    },
+    "TAC.Delayed.trace_delayed_lower": {
+      "file": "TAC/Delayed.lean",
+      "line": 83
+    },
+    "TAC.Arx.row_norm": {
+      "file": "TAC/Diagonal9.lean",
+      "line": 14
+    },
+    "TAC.Arx.row_product": {
+      "file": "TAC/Diagonal9.lean",
+      "line": 49
+    },
+    "TAC.Arx.diagonal": {
+      "file": "TAC/Diagonal9.lean",
+      "line": 71
+    },
+    "TAC.noise_direction_bound": {
+      "file": "TAC/Direction.lean",
+      "line": 8
+    },
+    "TAC.tail_zero": {
+      "file": "TAC/Edges.lean",
+      "line": 8
+    },
+    "TAC.projection_edges": {
+      "file": "TAC/Edges.lean",
+      "line": 23
+    },
+    "TAC.energy11": {
+      "file": "TAC/Energy11.lean",
+      "line": 22
+    },
+    "TAC.energy_good9": {
+      "file": "TAC/Energy9.lean",
+      "line": 20
+    },
+    "TAC.quiet_index": {
+      "file": "TAC/Entry.lean",
+      "line": 8
+    },
+    "TAC.late_bounds": {
+      "file": "TAC/Entry.lean",
+      "line": 21
+    },
+    "TAC.ae_rate": {
+      "file": "TAC/Entry.lean",
+      "line": 78
+    },
+    "TAC.rate_measurable": {
+      "file": "TAC/Entry.lean",
+      "line": 113
+    },
+    "TAC.entry11": {
+      "file": "TAC/Entry11.lean",
+      "line": 6
+    },
+    "TAC.history_entry12": {
+      "file": "TAC/Entry12.lean",
+      "line": 8
+    },
+    "TAC.noise_envelope": {
+      "file": "TAC/Envelope10.lean",
+      "line": 6
+    },
+    "TAC.impulse_envelope": {
+      "file": "TAC/Envelope10.lean",
+      "line": 33
+    },
+    "TAC.joint11": {
+      "file": "TAC/Event11.lean",
+      "line": 26
+    },
+    "TAC.fir_zero": {
+      "file": "TAC/Examples.lean",
+      "line": 5
+    },
+    "TAC.remark_one": {
+      "file": "TAC/Examples12.lean",
+      "line": 13
+    },
+    "TAC.example_fir": {
+      "file": "TAC/Examples12.lean",
+      "line": 49
+    },
+    "TAC.example_polynomials": {
+      "file": "TAC/Examples12.lean",
+      "line": 67
+    },
+    "TAC.example_ideal": {
+      "file": "TAC/Examples12.lean",
+      "line": 104
+    },
+    "TAC.example_arx": {
+      "file": "TAC/Examples12.lean",
+      "line": 139
+    },
+    "TAC.theta_nonzero": {
+      "file": "TAC/Exclusion.lean",
+      "line": 23
+    },
+    "TAC.selected_exclusion": {
+      "file": "TAC/Exclusion.lean",
+      "line": 57
+    },
+    "TAC.ideal_point11": {
+      "file": "TAC/Exit11.lean",
+      "line": 10
+    },
+    "TAC.stopped11": {
+      "file": "TAC/Exit11.lean",
+      "line": 86
+    },
+    "TAC.causal_peak": {
+      "file": "TAC/Exit8.lean",
+      "line": 8
+    },
+    "TAC.noise_zero": {
+      "file": "TAC/Exit8.lean",
+      "line": 34
+    },
+    "TAC.actual_peak": {
+      "file": "TAC/Exit8.lean",
+      "line": 40
+    },
+    "TAC.noise_peak": {
+      "file": "TAC/Exit8.lean",
+      "line": 88
+    },
+    "TAC.physical_nonexit": {
+      "file": "TAC/Exit8.lean",
+      "line": 101
+    },
+    "TAC.exit_projection": {
+      "file": "TAC/ExitProjection.lean",
+      "line": 10
+    },
+    "TAC.score_excludes_exit": {
+      "file": "TAC/ExitProjection.lean",
+      "line": 20
+    },
+    "TAC.filter_budget": {
+      "file": "TAC/FilterBudget.lean",
+      "line": 10
+    },
+    "TAC.filtered_score": {
+      "file": "TAC/FilterBudget.lean",
+      "line": 50
+    },
+    "TAC.Blocks.test_finite": {
+      "file": "TAC/Finite9.lean",
+      "line": 11
+    },
+    "TAC.Fir.leverage_compare": {
+      "file": "TAC/Fir.lean",
+      "line": 12
+    },
+    "TAC.Fir.budget": {
+      "file": "TAC/Fir.lean",
+      "line": 28
+    },
+    "TAC.Fir.deterministic": {
+      "file": "TAC/Fir.lean",
+      "line": 64
+    },
+    "TAC.Fir.thresholds": {
+      "file": "TAC/Fir.lean",
+      "line": 188
+    },
+    "TAC.Fir.lemma_seven": {
+      "file": "TAC/Fir.lean",
+      "line": 218
+    },
+    "TAC.Fir.ideal_history": {
+      "file": "TAC/Fir.lean",
+      "line": 255
+    },
+    "TAC.Fir.fir_det": {
+      "file": "TAC/Fir.lean",
+      "line": 308
+    },
+    "TAC.Fir.recurrence": {
+      "file": "TAC/Fir.lean",
+      "line": 337
+    },
+    "TAC.Fir12.change_prior": {
+      "file": "TAC/Fir12.lean",
+      "line": 13
+    },
+    "TAC.Fir12.score": {
+      "file": "TAC/Fir12.lean",
+      "line": 49
+    },
+    "TAC.Fir12.local_rate": {
+      "file": "TAC/Fir12.lean",
+      "line": 211
+    },
+    "TAC.Fir12.maxnormal": {
+      "file": "TAC/Fir12.lean",
+      "line": 352
+    },
+    "TAC.Fir12.strata": {
+      "file": "TAC/Fir12.lean",
+      "line": 410
+    },
+    "TAC.Fir12.known": {
+      "file": "TAC/Fir12.lean",
+      "line": 453
+    },
+    "TAC.Fir12.fixed": {
+      "file": "TAC/Fir12.lean",
+      "line": 497
+    },
+    "TAC.Fir12.remark2": {
+      "file": "TAC/Fir12.lean",
+      "line": 646
+    },
+    "TAC.Fir8.move": {
+      "file": "TAC/Fir8.lean",
+      "line": 8
+    },
+    "TAC.Fir8.short": {
+      "file": "TAC/Fir8.lean",
+      "line": 19
+    },
+    "TAC.Fir8.rows": {
+      "file": "TAC/Fir8.lean",
+      "line": 27
+    },
+    "TAC.Fir8.lag_uniform": {
+      "file": "TAC/Fir8.lean",
+      "line": 47
+    },
+    "TAC.Fir8.history": {
+      "file": "TAC/Fir8.lean",
+      "line": 74
+    },
+    "TAC.Fir8.uniform": {
+      "file": "TAC/Fir8.lean",
+      "line": 109
+    },
+    "TAC.Fir8.inverse_scaled": {
+      "file": "TAC/Fir8.lean",
+      "line": 179
+    },
+    "TAC.Fir8.exclude_scaled": {
+      "file": "TAC/Fir8.lean",
+      "line": 224
+    },
+    "TAC.Fir8.absorb": {
+      "file": "TAC/Fir8.lean",
+      "line": 256
+    },
+    "TAC.Fir8.weight": {
+      "file": "TAC/Fir8.lean",
+      "line": 274
+    },
+    "TAC.Fir9.previous": {
+      "file": "TAC/Fir9.lean",
+      "line": 11
+    },
+    "TAC.Fir9.residual": {
+      "file": "TAC/Fir9.lean",
+      "line": 30
+    },
+    "TAC.Fir9.nonexit": {
+      "file": "TAC/Fir9.lean",
+      "line": 52
+    },
+    "TAC.Fir9.safe": {
+      "file": "TAC/Fir9.lean",
+      "line": 153
+    },
+    "TAC.FirActual.cross_gain": {
+      "file": "TAC/FirActual.lean",
+      "line": 11
+    },
+    "TAC.FirActual.weighted_increment": {
+      "file": "TAC/FirActual.lean",
+      "line": 31
+    },
+    "TAC.FirActual.lag_sum": {
+      "file": "TAC/FirActual.lean",
+      "line": 51
+    },
+    "TAC.FirActual.exclude": {
+      "file": "TAC/FirActual.lean",
+      "line": 63
+    },
+    "TAC.FirActual.actual_update": {
+      "file": "TAC/FirActual.lean",
+      "line": 94
+    },
+    "TAC.FirFilter.inverse_exit": {
+      "file": "TAC/FirFilter.lean",
+      "line": 5
+    },
+    "TAC.FirNew.ideal_fixed": {
+      "file": "TAC/FirIdentity.lean",
+      "line": 11
+    },
+    "TAC.FirNew.physical_filter": {
+      "file": "TAC/FirIdentity.lean",
+      "line": 25
+    },
+    "TAC.FirNew.physical_bound": {
+      "file": "TAC/FirIdentity.lean",
+      "line": 73
+    },
+    "TAC.Fir8.physical": {
+      "file": "TAC/FirJoin8.lean",
+      "line": 7
+    },
+    "TAC.FirNew.projection": {
+      "file": "TAC/FirNew.lean",
+      "line": 8
+    },
+    "TAC.FirNew.lag": {
+      "file": "TAC/FirNew.lean",
+      "line": 24
+    },
+    "TAC.FirNew.projected_bound": {
+      "file": "TAC/FirNew.lean",
+      "line": 44
+    },
+    "TAC.FirNew.no_exit": {
+      "file": "TAC/FirNew.lean",
+      "line": 70
+    },
+    "TAC.FirNew.past_row": {
+      "file": "TAC/FirNew.lean",
+      "line": 91
+    },
+    "TAC.FirNew.firfiltered": {
+      "file": "TAC/FirNew.lean",
+      "line": 111
+    },
+    "TAC.FirNew.propagation": {
+      "file": "TAC/FirNew.lean",
+      "line": 130
+    },
+    "TAC.FirNew.scaled": {
+      "file": "TAC/FirNew.lean",
+      "line": 158
+    },
+    "TAC.FirNext.safe_leverage": {
+      "file": "TAC/FirNext.lean",
+      "line": 9
+    },
+    "TAC.Fir12.padding_measurable": {
+      "file": "TAC/FirPad12.lean",
+      "line": 11
+    },
+    "TAC.Fir12.padding_history": {
+      "file": "TAC/FirPad12.lean",
+      "line": 20
+    },
+    "TAC.Fir12.padding": {
+      "file": "TAC/FirPad12.lean",
+      "line": 24
+    },
+    "TAC.Fir12.padding_past": {
+      "file": "TAC/FirPad12.lean",
+      "line": 53
+    },
+    "TAC.Fir12.row_bound": {
+      "file": "TAC/FirPad12.lean",
+      "line": 77
+    },
+    "TAC.Fir9.stopping": {
+      "file": "TAC/FirStop9.lean",
+      "line": 6
+    },
+    "TAC.Fir12.appendixB": {
+      "file": "TAC/FirUnbounded12.lean",
+      "line": 14
+    },
+    "TAC.select12": {
+      "file": "TAC/Glue12.lean",
+      "line": 9
+    },
+    "TAC.two_mono12": {
+      "file": "TAC/Glue12.lean",
+      "line": 45
+    },
+    "TAC.Arx.tail_row": {
+      "file": "TAC/GramJoin9.lean",
+      "line": 8
+    },
+    "TAC.Arx.gram_join": {
+      "file": "TAC/GramJoin9.lean",
+      "line": 36
+    },
+    "TAC.Arx.products_summed": {
+      "file": "TAC/GramNew.lean",
+      "line": 8
+    },
+    "TAC.Arx.compare_summed": {
+      "file": "TAC/GramNew.lean",
+      "line": 57
+    },
+    "TAC.Arx.gram_from_diagonal": {
+      "file": "TAC/GramNew.lean",
+      "line": 112
+    },
+    "TAC.Arx.actual_window": {
+      "file": "TAC/GramNew.lean",
+      "line": 144
+    },
+    "TAC.Arx.sum_windows": {
+      "file": "TAC/GramNew.lean",
+      "line": 186
+    },
+    "TAC.Blocks.restricted": {
+      "file": "TAC/Hardy9.lean",
+      "line": 8
+    },
+    "TAC.Blocks.schur": {
+      "file": "TAC/Hardy9.lean",
+      "line": 40
+    },
+    "TAC.Blocks.physical_schur": {
+      "file": "TAC/HardyJoin9.lean",
+      "line": 8
+    },
+    "TAC.MartingaleBounds.high_step": {
+      "file": "TAC/High12.lean",
+      "line": 19
+    },
+    "TAC.MartingaleBounds.high_scalar_of_step": {
+      "file": "TAC/High12.lean",
+      "line": 82
+    },
+    "TAC.MartingaleBounds.high_scalar": {
+      "file": "TAC/High12.lean",
+      "line": 153
+    },
+    "TAC.MartingaleBounds.weight_finite": {
+      "file": "TAC/HighAlgebra12.lean",
+      "line": 10
+    },
+    "TAC.MartingaleBounds.high_real": {
+      "file": "TAC/HighAlgebra12.lean",
+      "line": 12
+    },
+    "TAC.MartingaleBounds.high_algebra": {
+      "file": "TAC/HighAlgebra12.lean",
+      "line": 88
+    },
+    "TAC.MartingaleBounds.high_vector_of_scalar": {
+      "file": "TAC/HighVector12.lean",
+      "line": 12
+    },
+    "TAC.MartingaleBounds.fixedscore_of_scalar": {
+      "file": "TAC/HighVector12.lean",
+      "line": 74
+    },
+    "TAC.MartingaleBounds.fixedscore": {
+      "file": "TAC/HighVector12.lean",
+      "line": 111
+    },
+    "TAC.history_direction": {
+      "file": "TAC/HistoryDirection.lean",
+      "line": 6
+    },
+    "TAC.lag_degrees": {
+      "file": "TAC/HistoryDirection.lean",
+      "line": 26
+    },
+    "TAC.filter_agree": {
+      "file": "TAC/HistoryDirection.lean",
+      "line": 42
+    },
+    "TAC.trajectory_direction": {
+      "file": "TAC/HistoryDirection.lean",
+      "line": 49
+    },
+    "TAC.ideal_prefix11": {
+      "file": "TAC/Ideal11.lean",
+      "line": 10
+    },
+    "TAC.ideal_upper11": {
+      "file": "TAC/Ideal11.lean",
+      "line": 47
+    },
+    "TAC.ideal_half11": {
+      "file": "TAC/IdealHalf11.lean",
+      "line": 10
+    },
+    "TAC.stopped_raw11": {
+      "file": "TAC/IdealHalf11.lean",
+      "line": 61
+    },
+    "TAC.raw_log11": {
+      "file": "TAC/IdealHalf11.lean",
+      "line": 104
+    },
+    "TAC.stopped_log11": {
+      "file": "TAC/IdealHalf11.lean",
+      "line": 153
+    },
+    "TAC.impulse_bound": {
+      "file": "TAC/ImpulseBound.lean",
+      "line": 8
+    },
+    "TAC.localized_rate": {
+      "file": "TAC/Integrated.lean",
+      "line": 13
+    },
+    "TAC.rate_from_two_estimates": {
+      "file": "TAC/Integrated.lean",
+      "line": 52
+    },
+    "TAC.performance_from_two_estimates": {
+      "file": "TAC/Integrated.lean",
+      "line": 149
+    },
+    "TAC.dual11": {
+      "file": "TAC/JoinMixed11.lean",
+      "line": 6
+    },
+    "TAC.normal_score11": {
+      "file": "TAC/JoinMixed11.lean",
+      "line": 15
+    },
+    "TAC.joint12": {
+      "file": "TAC/Joint12.lean",
+      "line": 13
+    },
+    "TAC.local_joint12": {
+      "file": "TAC/Joint12.lean",
+      "line": 55
+    },
+    "TAC.square_threshold": {
+      "file": "TAC/Joint9.lean",
+      "line": 12
+    },
+    "TAC.square_good": {
+      "file": "TAC/Joint9.lean",
+      "line": 25
+    },
+    "TAC.joint_window": {
+      "file": "TAC/Joint9.lean",
+      "line": 81
+    },
+    "TAC.Fir.ideal_history12": {
+      "file": "TAC/Lemma712.lean",
+      "line": 12
+    },
+    "TAC.Fir.physical_lemma_seven": {
+      "file": "TAC/Lemma712.lean",
+      "line": 66
+    },
+    "TAC.levels_measurable": {
+      "file": "TAC/Levels.lean",
+      "line": 12
+    },
+    "TAC.levels_cover": {
+      "file": "TAC/Levels.lean",
+      "line": 26
+    },
+    "TAC.direction_energy": {
+      "file": "TAC/Leverage.lean",
+      "line": 13
+    },
+    "TAC.direction_trace": {
+      "file": "TAC/Leverage.lean",
+      "line": 29
+    },
+    "TAC.direction_decay": {
+      "file": "TAC/Leverage.lean",
+      "line": 43
+    },
+    "TAC.window_split": {
+      "file": "TAC/Leverage.lean",
+      "line": 66
+    },
+    "TAC.shifted_window": {
+      "file": "TAC/Leverage.lean",
+      "line": 73
+    },
+    "TAC.edge_norm": {
+      "file": "TAC/Leverage.lean",
+      "line": 80
+    },
+    "TAC.convolution_edges": {
+      "file": "TAC/Leverage.lean",
+      "line": 94
+    },
+    "TAC.lag_energy": {
+      "file": "TAC/Leverage.lean",
+      "line": 112
+    },
+    "TAC.direction_bound": {
+      "file": "TAC/Leverage.lean",
+      "line": 138
+    },
+    "TAC.nonzero_symbol": {
+      "file": "TAC/Leverage.lean",
+      "line": 154
+    },
+    "TAC.limit_symbol": {
+      "file": "TAC/Leverage.lean",
+      "line": 180
+    },
+    "TAC.small_noise": {
+      "file": "TAC/Leverage.lean",
+      "line": 202
+    },
+    "TAC.window_contradiction": {
+      "file": "TAC/Leverage.lean",
+      "line": 220
+    },
+    "TAC.exclude_times": {
+      "file": "TAC/LeverageFinal.lean",
+      "line": 10
+    },
+    "TAC.leverage_final": {
+      "file": "TAC/LeverageFinal.lean",
+      "line": 37
+    },
+    "TAC.performance_from_entry": {
+      "file": "TAC/LeverageFinal.lean",
+      "line": 86
+    },
+    "TAC.half_threshold12": {
+      "file": "TAC/Local12.lean",
+      "line": 10
+    },
+    "TAC.lemma_two": {
+      "file": "TAC/Local12.lean",
+      "line": 27
+    },
+    "TAC.window_meas": {
+      "file": "TAC/Local9.lean",
+      "line": 22
+    },
+    "TAC.localized_window": {
+      "file": "TAC/Local9.lean",
+      "line": 52
+    },
+    "TAC.localized_rows": {
+      "file": "TAC/Local9.lean",
+      "line": 125
+    },
+    "TAC.row_bounds": {
+      "file": "TAC/Local9.lean",
+      "line": 190
+    },
+    "TAC.closed_window": {
+      "file": "TAC/Local9.lean",
+      "line": 244
+    },
+    "TAC.clipped_square": {
+      "file": "TAC/LocalizedSquare.lean",
+      "line": 10
+    },
+    "TAC.restart_square": {
+      "file": "TAC/LocalizedSquare.lean",
+      "line": 65
+    },
+    "TAC.closed_weighted_square": {
+      "file": "TAC/LocalizedSquare.lean",
+      "line": 109
+    },
+    "TAC.Blocks.schur_terms": {
+      "file": "TAC/Lower11.lean",
+      "line": 15
+    },
+    "TAC.Blocks.physical_lower_sum": {
+      "file": "TAC/Lower11.lean",
+      "line": 54
+    },
+    "TAC.Blocks.error_square": {
+      "file": "TAC/Lower11.lean",
+      "line": 99
+    },
+    "TAC.Blocks.left_perturbation": {
+      "file": "TAC/Lower11.lean",
+      "line": 121
+    },
+    "TAC.Blocks.right_noise": {
+      "file": "TAC/Lower11.lean",
+      "line": 148
+    },
+    "TAC.Blocks.joint_pairing": {
+      "file": "TAC/Lower11.lean",
+      "line": 176
+    },
+    "TAC.Blocks.prior_error": {
+      "file": "TAC/Lower11.lean",
+      "line": 189
+    },
+    "TAC.Blocks.split_error": {
+      "file": "TAC/Lower11.lean",
+      "line": 235
+    },
+    "TAC.Blocks.feasible_scale": {
+      "file": "TAC/Lower11.lean",
+      "line": 312
+    },
+    "TAC.Blocks.combine_error": {
+      "file": "TAC/Lower11.lean",
+      "line": 344
+    },
+    "TAC.Blocks.lower_on_energy": {
+      "file": "TAC/Lower11.lean",
+      "line": 377
+    },
+    "TAC.finish9": {
+      "file": "TAC/Main9.lean",
+      "line": 17
+    },
+    "TAC.performance_from_arx": {
+      "file": "TAC/Main9.lean",
+      "line": 34
+    },
+    "TAC.MartingaleBounds.small_scalar": {
+      "file": "TAC/Martingale.lean",
+      "line": 13
+    },
+    "TAC.MartingaleBounds.small_euclidean": {
+      "file": "TAC/Martingale.lean",
+      "line": 47
+    },
+    "TAC.MartingaleBounds.small_vector": {
+      "file": "TAC/Martingale.lean",
+      "line": 65
+    },
+    "TAC.MartingaleBounds.stopped_high": {
+      "file": "TAC/Martingale.lean",
+      "line": 118
+    },
+    "TAC.Fir12.maxnormal_random": {
+      "file": "TAC/Max12.lean",
+      "line": 13
+    },
+    "TAC.Blocks.physical_minimum": {
+      "file": "TAC/Minimizer9.lean",
+      "line": 8
+    },
+    "TAC.Blocks.score_split": {
+      "file": "TAC/Minimizer9.lean",
+      "line": 56
+    },
+    "TAC.Blocks.isolate": {
+      "file": "TAC/Minimizer9.lean",
+      "line": 97
+    },
+    "TAC.perturb_energy": {
+      "file": "TAC/Mixed11.lean",
+      "line": 12
+    },
+    "TAC.perturb_adapted": {
+      "file": "TAC/Mixed11.lean",
+      "line": 33
+    },
+    "TAC.restart_perturb": {
+      "file": "TAC/Mixed11.lean",
+      "line": 47
+    },
+    "TAC.perturb_threshold": {
+      "file": "TAC/Mixed11.lean",
+      "line": 143
+    },
+    "TAC.perturb_projection": {
+      "file": "TAC/Mixed11.lean",
+      "line": 158
+    },
+    "TAC.ls_rates": {
+      "file": "TAC/Model.lean",
+      "line": 43
+    },
+    "TAC.tracking_remainder": {
+      "file": "TAC/Model.lean",
+      "line": 98
+    },
+    "TAC.reduction": {
+      "file": "TAC/Model.lean",
+      "line": 139
+    },
+    "TAC.Blocks.known_square": {
+      "file": "TAC/Moments9.lean",
+      "line": 10
+    },
+    "TAC.Blocks.test_square": {
+      "file": "TAC/Moments9.lean",
+      "line": 30
+    },
+    "TAC.Blocks.test_power": {
+      "file": "TAC/Moments9.lean",
+      "line": 93
+    },
+    "TAC.Blocks.test_compare": {
+      "file": "TAC/Moments9.lean",
+      "line": 141
+    },
+    "TAC.uniform_noise": {
+      "file": "TAC/Noise.lean",
+      "line": 7
+    },
+    "TAC.Nonexit.log_rate": {
+      "file": "TAC/Nonexit.lean",
+      "line": 10
+    },
+    "TAC.Nonexit.bounded_leverage": {
+      "file": "TAC/Nonexit.lean",
+      "line": 59
+    },
+    "TAC.Nonexit.arx": {
+      "file": "TAC/Nonexit.lean",
+      "line": 89
+    },
+    "TAC.Nonexit.fir": {
+      "file": "TAC/Nonexit.lean",
+      "line": 102
+    },
+    "TAC.Nonexit.transfer": {
+      "file": "TAC/Nonexit.lean",
+      "line": 117
+    },
+    "TAC.Nonexit.bigO_set": {
+      "file": "TAC/Nonexit.lean",
+      "line": 150
+    },
+    "TAC.Nonexit.joint": {
+      "file": "TAC/Nonexit.lean",
+      "line": 177
+    },
+    "TAC.Blocks.normalize_block": {
+      "file": "TAC/Normalized9.lean",
+      "line": 12
+    },
+    "TAC.Blocks.minimize": {
+      "file": "TAC/Normalized9.lean",
+      "line": 104
+    },
+    "TAC.local_score11": {
+      "file": "TAC/Pair11.lean",
+      "line": 11
+    },
+    "TAC.noise_law": {
+      "file": "TAC/Path12.lean",
+      "line": 14
+    },
+    "TAC.NoiseLaw.lower": {
+      "file": "TAC/Path12.lean",
+      "line": 51
+    },
+    "TAC.NoiseLaw.energy": {
+      "file": "TAC/Path12.lean",
+      "line": 74
+    },
+    "TAC.path_direction": {
+      "file": "TAC/Path12.lean",
+      "line": 95
+    },
+    "TAC.lemma_three": {
+      "file": "TAC/Path12.lean",
+      "line": 122
+    },
+    "TAC.general_direction": {
+      "file": "TAC/Path12.lean",
+      "line": 149
+    },
+    "TAC.general_path_direction": {
+      "file": "TAC/Path12.lean",
+      "line": 170
+    },
+    "TAC.general_selected": {
+      "file": "TAC/Path12.lean",
+      "line": 198
+    },
+    "TAC.lemma_three_general": {
+      "file": "TAC/Path12.lean",
+      "line": 297
+    },
+    "TAC.clean_projection": {
+      "file": "TAC/Physical11.lean",
+      "line": 17
+    },
+    "TAC.physical_budget": {
+      "file": "TAC/Physical11.lean",
+      "line": 41
+    },
+    "TAC.radius11": {
+      "file": "TAC/Radius11.lean",
+      "line": 7
+    },
+    "TAC.restrict11": {
+      "file": "TAC/Radius11.lean",
+      "line": 30
+    },
+    "TAC.arx_ideal": {
+      "file": "TAC/Rank.lean",
+      "line": 8
+    },
+    "TAC.repeated_rank": {
+      "file": "TAC/Rank.lean",
+      "line": 15
+    },
+    "TAC.arx_covariance": {
+      "file": "TAC/Rank.lean",
+      "line": 35
+    },
+    "TAC.Blocks.raw_lower": {
+      "file": "TAC/Raw9.lean",
+      "line": 8
+    },
+    "TAC.remark_two12": {
+      "file": "TAC/Remark12.lean",
+      "line": 11
+    },
+    "TAC.run_tail": {
+      "file": "TAC/Restart8.lean",
+      "line": 9
+    },
+    "TAC.restart_safe": {
+      "file": "TAC/Restart8.lean",
+      "line": 18
+    },
+    "TAC.performance_from_stopped": {
+      "file": "TAC/Restart8.lean",
+      "line": 60
+    },
+    "TAC.restart_union": {
+      "file": "TAC/RestartNext.lean",
+      "line": 9
+    },
+    "TAC.performance_from_strata": {
+      "file": "TAC/RestartNext.lean",
+      "line": 49
+    },
+    "TAC.row_order11": {
+      "file": "TAC/Rows11.lean",
+      "line": 8
+    },
+    "TAC.lag11": {
+      "file": "TAC/Rows11.lean",
+      "line": 38
+    },
+    "TAC.decreasing_safe": {
+      "file": "TAC/SafeLimit.lean",
+      "line": 11
+    },
+    "TAC.safe_from_windows": {
+      "file": "TAC/SafeLimit.lean",
+      "line": 61
+    },
+    "TAC.performance_from_windows": {
+      "file": "TAC/SafeLimit.lean",
+      "line": 98
+    },
+    "TAC.performance_from_finite_strata": {
+      "file": "TAC/SafeLimit.lean",
+      "line": 154
+    },
+    "TAC.safe_intersection": {
+      "file": "TAC/Safety8.lean",
+      "line": 27
+    },
+    "TAC.clock_bounds": {
+      "file": "TAC/Scale10.lean",
+      "line": 6
+    },
+    "TAC.scale_lower": {
+      "file": "TAC/Scale10.lean",
+      "line": 21
+    },
+    "TAC.second_half": {
+      "file": "TAC/Scale10.lean",
+      "line": 31
+    },
+    "TAC.half_uniform": {
+      "file": "TAC/Scale10.lean",
+      "line": 54
+    },
+    "TAC.mask11": {
+      "file": "TAC/Score11.lean",
+      "line": 9
+    },
+    "TAC.restart_score11": {
+      "file": "TAC/Score11.lean",
+      "line": 67
+    },
+    "TAC.Blocks.physical_lower": {
+      "file": "TAC/Score9.lean",
+      "line": 10
+    },
+    "TAC.uniform_exception": {
+      "file": "TAC/ScoreLimit.lean",
+      "line": 9
+    },
+    "TAC.score_all": {
+      "file": "TAC/ScoreLimit.lean",
+      "line": 38
+    },
+    "TAC.score_before": {
+      "file": "TAC/ScoreLimit.lean",
+      "line": 74
+    },
+    "TAC.score_new": {
+      "file": "TAC/ScoreNew.lean",
+      "line": 9
+    },
+    "TAC.score_clock": {
+      "file": "TAC/ScoreNew.lean",
+      "line": 84
+    },
+    "TAC.logSq_sublinear": {
+      "file": "TAC/SectionIII.lean",
+      "line": 12
+    },
+    "TAC.logSq_diverges": {
+      "file": "TAC/SectionIII.lean",
+      "line": 17
+    },
+    "TAC.levy_excludes_entry": {
+      "file": "TAC/SectionIII.lean",
+      "line": 22
+    },
+    "TAC.direction_elimination": {
+      "file": "TAC/SectionIII.lean",
+      "line": 38
+    },
+    "TAC.circle_contradiction": {
+      "file": "TAC/SectionIII.lean",
+      "line": 46
+    },
+    "TAC.dilation": {
+      "file": "TAC/SectionIII.lean",
+      "line": 68
+    },
+    "TAC.radius_transfer": {
+      "file": "TAC/SectionIII.lean",
+      "line": 89
+    },
+    "TAC.leverage_lower": {
+      "file": "TAC/SectionIII.lean",
+      "line": 112
+    },
+    "TAC.minimal_projection": {
+      "file": "TAC/Selection.lean",
+      "line": 7
+    },
+    "TAC.maximizing_times": {
+      "file": "TAC/Selection.lean",
+      "line": 34
+    },
+    "TAC.sharp12": {
+      "file": "TAC/Sharp12.lean",
+      "line": 8
+    },
+    "TAC.small_subsequence": {
+      "file": "TAC/Small.lean",
+      "line": 10
+    },
+    "TAC.spectral_control": {
+      "file": "TAC/Spectrum.lean",
+      "line": 7
+    },
+    "TAC.split12": {
+      "file": "TAC/Split12.lean",
+      "line": 11
+    },
+    "TAC.Arx.bv_bound": {
+      "file": "TAC/Static11.lean",
+      "line": 6
+    },
+    "TAC.Arx.injective_symbol": {
+      "file": "TAC/Static11.lean",
+      "line": 13
+    },
+    "TAC.Arx.norm_equiv": {
+      "file": "TAC/Static11.lean",
+      "line": 35
+    },
+    "TAC.Arx.gain_range": {
+      "file": "TAC/Static11.lean",
+      "line": 79
+    },
+    "TAC.Arx.physical_gram": {
+      "file": "TAC/Static11.lean",
+      "line": 110
+    },
+    "TAC.Stopped.increment": {
+      "file": "TAC/Stopped.lean",
+      "line": 12
+    },
+    "TAC.Stopped.compare": {
+      "file": "TAC/Stopped.lean",
+      "line": 39
+    },
+    "TAC.Stopped.safea": {
+      "file": "TAC/Stopped.lean",
+      "line": 66
+    },
+    "TAC.Stopped.safeb": {
+      "file": "TAC/Stopped.lean",
+      "line": 163
+    },
+    "TAC.Stopped.simultaneous": {
+      "file": "TAC/Stopped.lean",
+      "line": 215
+    },
+    "TAC.stratum11": {
+      "file": "TAC/Stratum11.lean",
+      "line": 6
+    },
+    "TAC.sum11": {
+      "file": "TAC/Sum11.lean",
+      "line": 9
+    },
+    "TAC.symbol_bound": {
+      "file": "TAC/Symbol.lean",
+      "line": 30
+    },
+    "TAC.prefix_decay": {
+      "file": "TAC/Symbol.lean",
+      "line": 38
+    },
+    "TAC.projected_decay": {
+      "file": "TAC/Symbol.lean",
+      "line": 56
+    },
+    "TAC.Blocks.pointwise_lower": {
+      "file": "TAC/Tail9.lean",
+      "line": 10
+    },
+    "TAC.unit_test11": {
+      "file": "TAC/Test11.lean",
+      "line": 6
+    },
+    "TAC.test_energy11": {
+      "file": "TAC/Test11.lean",
+      "line": 35
+    },
+    "TAC.Blocks.noise_lift": {
+      "file": "TAC/TestBound9.lean",
+      "line": 8
+    },
+    "TAC.Blocks.test_bound": {
+      "file": "TAC/TestBound9.lean",
+      "line": 49
+    },
+    "TAC.Blocks.physical_normal": {
+      "file": "TAC/TestNormal9.lean",
+      "line": 7
+    },
+    "TAC.theta_identity": {
+      "file": "TAC/Theta.lean",
+      "line": 8
+    },
+    "TAC.projection_sum": {
+      "file": "TAC/Theta.lean",
+      "line": 16
+    },
+    "TAC.theta_scale": {
+      "file": "TAC/Theta.lean",
+      "line": 23
+    },
+    "TAC.symbol_limit": {
+      "file": "TAC/Theta.lean",
+      "line": 38
+    },
+    "TAC.input_limit": {
+      "file": "TAC/Theta.lean",
+      "line": 45
+    },
+    "TAC.symbol_degree": {
+      "file": "TAC/Theta.lean",
+      "line": 53
+    },
+    "TAC.symbol_survives": {
+      "file": "TAC/Theta.lean",
+      "line": 64
+    },
+    "TAC.prefix_transfer12": {
+      "file": "TAC/Transfer12.lean",
+      "line": 20
+    },
+    "TAC.energy_transfer12": {
+      "file": "TAC/Transfer12.lean",
+      "line": 27
+    },
+    "TAC.sum_transfer12": {
+      "file": "TAC/Transfer12.lean",
+      "line": 74
+    },
+    "TAC.gram_transfer12": {
+      "file": "TAC/Transfer12.lean",
+      "line": 86
+    },
+    "TAC.Blocks.mass_measurable": {
+      "file": "TAC/Transfer9.lean",
+      "line": 17
+    },
+    "TAC.Blocks.localized_mass": {
+      "file": "TAC/Transfer9.lean",
+      "line": 35
+    },
+    "TAC.two_scores11": {
+      "file": "TAC/Two11.lean",
+      "line": 16
+    },
+    "GramCov.LinearMartingale.linear_martingale_tail12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 10
+    },
+    "GramCov.BlockLower.positive_drift_block_tail12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 73
+    },
+    "GramCov.BlockLower.positive_drift_smaller_initial_tail12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 136
+    },
+    "GramCov.BlockLower.positive_drift_initial_high_probability12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 205
+    },
+    "TAC.Blocks.lower12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 227
+    },
+    "TAC.Blocks.stopped_lower12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 283
+    },
+    "TAC.Blocks.pointwise_lower12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 321
+    },
+    "TAC.Blocks.physical_lower12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 388
+    },
+    "TAC.Blocks.raw_lower12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 514
+    },
+    "TAC.Blocks.localized_mass12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 562
+    },
+    "TAC.joint_test12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 627
+    },
+    "TAC.restart_score12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 682
+    },
+    "TAC.local_score12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 734
+    },
+    "TAC.restart_perturb12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 789
+    },
+    "TAC.two_scores12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 888
+    },
+    "TAC.joint_uniform12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 981
+    },
+    "TAC.arx_uniform12": {
+      "file": "TAC/Uniform12.lean",
+      "line": 1059
+    },
+    "TAC.lemma_two_uniform": {
+      "file": "TAC/UniformLocal12.lean",
+      "line": 11
+    },
+    "TAC.Arx.frozen_step": {
+      "file": "TAC/Upper11.lean",
+      "line": 8
+    },
+    "TAC.Arx.frozen_error": {
+      "file": "TAC/Upper11.lean",
+      "line": 38
+    },
+    "TAC.Arx.row_upper": {
+      "file": "TAC/Upper11.lean",
+      "line": 80
+    },
+    "TAC.Arx.visits": {
+      "file": "TAC/Upper11.lean",
+      "line": 96
+    },
+    "TAC.Arx.frozen_upper": {
+      "file": "TAC/Upper11.lean",
+      "line": 110
+    },
+    "TAC.Arx.ideal_filter": {
+      "file": "TAC/Upper11.lean",
+      "line": 180
+    },
+    "TAC.Arx.recover_ideal": {
+      "file": "TAC/Upper11.lean",
+      "line": 207
+    },
+    "TAC.Arx.compare_physical": {
+      "file": "TAC/Upper11.lean",
+      "line": 265
+    },
+    "TAC.vector_unbounded": {
+      "file": "TAC/VectorScore.lean",
+      "line": 9
+    },
+    "TAC.joint_mixed": {
+      "file": "TAC/VectorScore.lean",
+      "line": 58
+    },
+    "TAC.weighted11": {
+      "file": "TAC/Weighted11.lean",
+      "line": 6
+    },
+    "TAC.window_lower": {
+      "file": "TAC/Window8.lean",
+      "line": 11
+    },
+    "TAC.window_filter": {
+      "file": "TAC/Window8.lean",
+      "line": 65
+    },
+    "TAC.window_noise": {
+      "file": "TAC/Window8.lean",
+      "line": 81
+    },
+    "TAC.affine_window": {
+      "file": "TAC/Window8.lean",
+      "line": 101
+    },
+    "TAC.row_predictable": {
+      "file": "TAC/Window8.lean",
+      "line": 142
+    },
+    "TAC.physical_window": {
+      "file": "TAC/Window8.lean",
+      "line": 178
+    },
+    "TAC.window_scalar": {
+      "file": "TAC/WindowJoin9.lean",
+      "line": 10
+    },
+    "TAC.small_before": {
+      "file": "TAC/WindowJoin9.lean",
+      "line": 31
+    },
+    "TAC.stopped_window": {
+      "file": "TAC/WindowJoin9.lean",
+      "line": 46
+    },
+    "TAC.padded_filter": {
+      "file": "TAC/WindowNoise.lean",
+      "line": 8
+    },
+    "TAC.reverse_window": {
+      "file": "TAC/WindowNoise.lean",
+      "line": 21
+    },
+    "TAC.window_noise_bound": {
+      "file": "TAC/WindowNoise.lean",
+      "line": 29
+    },
+    "TAC.plant_direction_bound": {
+      "file": "TAC/WindowNoise.lean",
+      "line": 64
+    },
+    "TAC.MartingaleBounds.fixedscore_uniform": {
+      "file": "TAC/AppendixA15.lean",
+      "line": 11
+    },
+    "TAC.Delayed.gramtail_uniform": {
+      "file": "TAC/AppendixA15.lean",
+      "line": 49
+    },
+    "TAC.Fir12.maxnormal_uniform": {
+      "file": "TAC/AppendixB15.lean",
+      "line": 9
+    },
+    "TAC.Fir12.maxnormal_random_uniform": {
+      "file": "TAC/AppendixB15.lean",
+      "line": 66
+    },
+    "TAC.Fir12.appendixB_uniform": {
+      "file": "TAC/AppendixB15.lean",
+      "line": 194
+    },
+    "TAC.Fir12.physical_maxnormal": {
+      "file": "TAC/FirPhysical15.lean",
+      "line": 11
+    },
+    "TAC.Fir12.sharpLocal": {
+      "file": "TAC/FirSharp15.lean",
+      "line": 11
+    },
+    "TAC.Fir12.sharpFixed": {
+      "file": "TAC/FirSharp15.lean",
+      "line": 152
+    },
+    "TAC.manuscriptUpdate": {
+      "file": "TAC/Update15.lean",
+      "line": 5
+    }
+  },
+  "original": [
+    "Paper002.Moment.GuoBurstsFinal.original_bursts_local",
+    "GramCov.source_outer_comparison_constants_local",
+    "Paper002.Moment.GrowthApplication.original_growth",
+    "Paper002.Moment.SourceApplication.original_fir_maximal",
+    "Paper002.Moment.FirStoppedScore.fir_bounded_with_accepted_guo_local",
+    "GramCov.NoiseSquare.paper_noise_square_strong_law",
+    "Paper002.Moment.EndpointFinal.original_guo_applicability_local",
+    "GramCov.ZeroReference.actual_example_complete",
+    "Paper002.Moment.LeverageAll.original_leverage_all_exponents",
+    "GramCov.source_matrixmax_random_strict_tail",
+    "GramCov.source_martingale_bounds",
+    "GramCov.source_performance_reduction",
+    "GramCov.LocalEnergy.source_local_energy_on_initial_event",
+    "Paper002.Moment.BurstWindow.actual_kernel_filter_and_full_homogeneous",
+    "Paper002.Moment.BurstWindow.source_burstinfo_complete_local",
+    "GramCov.RecordMeasure.source_original_coordinate_structure",
+    "GramCov.RecordMeasure.source_polynomial_vector_filter_gram",
+    "GramCov.RecordMeasure.source_regressor_decomposition_complete",
+    "GramCov.LocalEnergy.source_annihilator_complete_local",
+    "GramCov.RecordMeasure.original_inverse_with_restart_bounds",
+    "GramCov.RecordMeasure.source_global_record_b3_probability_with_record_constant_local",
+    "GramCov.RecordMeasure.source_original_nonexit_complete_local",
+    "GramCov.FrozenDerivative.source_frozen_derivative_complete",
+    "GramCov.RecordMeasure.source_record_representation_complete",
+    "GramCov.Defined.source_defined_adapted_complete",
+    "GramCov.StableEstimates.source_stable_system_estimates",
+    "GramCov.LocalEnergy.source_original_reference_and_gain",
+    "GramCov.FirCooling.source_original_fir_cooling_and_budget_local",
+    "GramCov.GlobalActual.source_original_main_performance_local",
+    "GramCov.GlobalActual.source_original_transition_probability_local",
+    "GramCov.TrackingEquivalence.source_original_tracking_equivalences"
+  ],
+  "reuse": [
+    "Paper002.closed_normal_equation",
+    "Paper002.closed_energy_identity",
+    "Paper002.closed_ce",
+    "Paper002.closed_residual_adapted",
+    "Paper002.Moment.GenuineNoise.genuine_noise_square_strong_law",
+    "GramCov.LiteratureGuo.guo_regularized_bounds",
+    "GramCov.LiteratureMatrixStopping.normalized_matrix_lower_bound"
+  ],
+  "historical_helpers": [
+    "GramCov.tropp_normalized_supermartingale",
+    "GramCov.normalized_time_uniform_matrix_lower"
+  ],
+  "r15": [
+    "TAC.MartingaleBounds.fixedscore_uniform",
+    "TAC.Delayed.gramtail_uniform",
+    "TAC.Fir12.maxnormal_uniform",
+    "TAC.Fir12.maxnormal_random_uniform",
+    "TAC.Fir12.appendixB_uniform",
+    "TAC.Fir12.physical_maxnormal",
+    "TAC.Fir12.sharpLocal",
+    "TAC.Fir12.sharpFixed",
+    "TAC.manuscriptUpdate"
+  ]
+}
