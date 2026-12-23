@@ -38,3 +38,5 @@ A clean build of the release archive passed all 4,018 Lake jobs. The verifier ch
 For citations, use the [r15 release record](https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15). The SHA-256 file applies to the named attachment `TAC_STR-Lean-r15.zip`. GitHub also generates archives of the repository with different packaging.
 
 See [NOTICE.md](NOTICE.md) for attribution and licensing. The [October 2026 release](https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/proofs-2026-10-24) and its [earlier manuscript](https://github.com/liuzhaobo-site/ls-str-lean/tree/eb95575b86de8a08904fff4f444cfee9a643487f/paper) are archived separately.
+
+The `paper/` directory on the default branch preserves the October 2026 manuscript at its original URLs. The [r15 source tree](https://github.com/liuzhaobo-site/ls-str-lean/tree/r15) contains the formalization for the revised manuscript.
